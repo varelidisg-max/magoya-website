@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Catering &amp; Off-Premises — Magoya Japanese Restaurant, Chester NY</title>
+  <meta name="description" content="Magoya caters take-out and off-premises events across the Hudson Valley — from office lunches to private celebrations. Featuring our Box Combinations." />
+  <!-- BASE URL: https://www.magoyausa.com — change here (and JSON-LD below) for staging -->
+  <link rel="canonical" href="https://www.magoyausa.com/catering.html" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Catering &amp; Off-Premises — Magoya Japanese Restaurant" />
+  <meta property="og:description" content="Take-out and off-premises catering for events of any size in the Hudson Valley." />
+  <meta property="og:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catering &amp; Off-Premises — Magoya" />
+  <meta name="twitter:description" content="Catering and take-out from Magoya, Chester NY." />
+  <meta name="twitter:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+
+  <!-- Fonts -->
+  <!-- Self-hosted fonts (latin subset) — no external CDN -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <a class="navbar__logo" href="index.html">MAGOYA</a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="todays-special.html">Today's Special</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="catering.html" aria-current="page">Catering</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="navbar__right">
+      <!-- TODO: swap for OpenTable/Resy embed -->
+      <a class="btn btn-glass liquid-glass navbar__reserve" href="tel:+18454697874">Reserve</a>
+      <a class="icon-btn liquid-glass navbar__map" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener" aria-label="Get directions" title="Get directions">
+        <i data-lucide="map-pin"></i>
+      </a>
+      <button class="navbar__burger liquid-glass" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon-menu" data-lucide="menu"></i>
+        <i class="icon-x" data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="todays-special.html">Today's Special</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="catering.html" aria-current="page">Catering</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a class="btn btn-solid" href="tel:+18454697874">Reserve</a>
+      <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="about-hero" aria-label="Catering and off-premises">
+    <div class="container about-hero__grid">
+      <div class="about-hero__media reveal">
+        <img src="assets/img/catering/platter.jpg" alt="A catering platter of assorted sushi and rolls" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+      </div>
+      <div class="reveal" data-delay="80">
+        <span class="eyebrow">Off-premises</span>
+        <h1 class="serif">Catering &amp; Off-Premises</h1>
+        <p>From office lunches to private celebrations across the Hudson Valley — Magoya brings the counter to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="content">
+
+    <!-- ============ INTRO ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="catering-intro reveal">
+          <span class="eyebrow">What we do</span>
+          <h2 class="serif" style="margin-top:.5rem;">Take-out &amp; catering for events of any size.</h2>
+          <p>
+            Magoya specializes in take-out and off-premises catering — from a working lunch
+            for the office to a private celebration at home. Chef Kenny prepares the same
+            sushi, sashimi and Japanese plates you'll find on our menu, packed to travel and
+            ready to serve. Tell us the occasion and the headcount, and we'll help you build
+            the spread.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOX COMBINATIONS ============ -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">A great place to start</span>
+          <h2 class="serif" style="margin-top:.5rem;">Box Combinations</h2>
+          <p class="menu-section__note">Each box is served with soup — an easy, complete option for groups.</p>
+        </div>
+
+        <div class="combo-board reveal" data-delay="80">
+          <div class="menu-item"><div class="price-row"><span class="name">Box Combo A</span><span class="leader"></span><span class="price">$23.95</span></div><p class="menu-item__desc">Chicken teriyaki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+          <div class="menu-item"><div class="price-row"><span class="name">Box Combo B</span><span class="leader"></span><span class="price">$28.95</span></div><p class="menu-item__desc">Bulgoki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+          <div class="menu-item"><div class="price-row"><span class="name">Box Combo C</span><span class="leader"></span><span class="price">$26.95</span></div><p class="menu-item__desc">Negimayaki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+          <div class="menu-item"><div class="price-row"><span class="name">Box Combo D</span><span class="leader"></span><span class="price">$28.95</span></div><p class="menu-item__desc">Sushi &amp; sashimi, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+          <div class="menu-item"><div class="price-row"><span class="name">Box Combo E</span><span class="leader"></span><span class="price">$32.95</span></div><p class="menu-item__desc">Sushi, eel steak, tempura, spicy tuna roll, gyoza, shumai &amp; salad.</p></div>
+        </div>
+
+        <p class="menu-legal reveal" style="margin-top:1.25rem;">
+          Looking for platters, rolls or sashimi by the tray? See the
+          <a href="menu.html" class="amber">full menu</a> and mention what you'd like when you reach out.
+          Prices and availability subject to change.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section closing-band">
+      <div class="container">
+        <div class="reveal" style="text-align:left;">
+          <span class="eyebrow">How it works</span>
+          <h2 class="serif" style="margin-top:.5rem; max-width:none;">Three simple steps.</h2>
+        </div>
+        <div class="steps reveal" data-delay="80">
+          <div class="step">
+            <div class="step__n">1</div>
+            <h3 class="serif">Call</h3>
+            <p>Give us a ring at <a href="tel:+18454697874" class="amber">(845) 469-7874</a> — or send a note through our contact page — with your date, headcount and any dietary needs.</p>
+          </div>
+          <div class="step">
+            <div class="step__n">2</div>
+            <h3 class="serif">Choose</h3>
+            <p>Build your spread from the menu — Box Combinations, sushi and sashimi, teriyaki, tempura and more. We'll help you plan the quantities.</p>
+          </div>
+          <div class="step">
+            <div class="step__n">3</div>
+            <h3 class="serif">We prepare it</h3>
+            <p>Chef Kenny prepares everything fresh, packed and ready to serve for pickup or off-premises delivery.<!-- TODO: confirm delivery radius, lead time & any order minimum with the owner --></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING CTA ============ -->
+    <section class="section">
+      <div class="container" style="text-align:center;">
+        <span class="eyebrow">Let's plan it</span>
+        <h2 class="serif" style="margin-top:.5rem; max-width:22ch; margin-inline:auto;">Ready to cater your next event?</h2>
+        <div class="closing-band__actions">
+          <a class="btn btn-solid" href="contact.html">Request a quote <i data-lucide="arrow-right"></i></a>
+          <a class="btn btn-glass liquid-glass" href="tel:+18454697874">Call us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h2 class="serif">MAGOYA</h2>
+        <p class="muted">Sushi, sashimi and Japanese kitchen — where East meets West, in the Hudson Valley.</p>
+        <div class="footer__social">
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Facebook" title="Facebook"><i data-lucide="facebook"></i></a>
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Instagram" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a class="icon-btn liquid-glass" href="https://www.yelp.com/biz/magoya-japanese-restaurant-chester" target="_blank" rel="noopener" aria-label="Yelp" title="Yelp"><i data-lucide="star"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="todays-special.html">Today's Special</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <ul>
+          <li><span>41 Brookside Ave</span></li>
+          <li><span>Chester, NY 10918</span></li>
+          <li><a href="tel:+18454697874">Tel (845) 469-7874</a></li>
+          <li><span>Fax (845) 469-7743</span></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon–Thu · 12:00–21:30</span></li>
+          <li><span>Fri–Sat · 12:00–22:00</span></li>
+          <li><span>Sun · 12:00–21:00</span></li>
+          <li><span class="amber">Tue · Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2025 Magoya. All rights reserved.</span>
+      <span>Chester, NY · Hudson Valley</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script defer src="assets/js/lib/gsap.min.js"></script>
+  <script defer src="assets/js/lib/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lib/lenis.min.js"></script>
+  <script defer src="assets/js/lib/lucide.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>

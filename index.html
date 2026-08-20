@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Magoya — Japanese Restaurant in Chester, NY</title>
+  <meta name="description" content="Hand-crafted sushi, sashimi and Japanese entrées from Chef Kenny in Chester, NY. Twenty-five years fusing Eastern tradition with Western technique in the Hudson Valley." />
+  <!-- BASE URL: https://www.magoyausa.com — change here (and JSON-LD below) for staging -->
+  <link rel="canonical" href="https://www.magoyausa.com/index.html" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Magoya — Japanese Restaurant in Chester, NY" />
+  <meta property="og:description" content="The art of Japanese dining, where East meets West. Sushi, sashimi and Japanese kitchen by Chef Kenny." />
+  <meta property="og:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Magoya — Japanese Restaurant in Chester, NY" />
+  <meta name="twitter:description" content="Sushi, sashimi and Japanese kitchen by Chef Kenny. Chester, NY." />
+  <meta name="twitter:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+
+  <!-- Fonts -->
+  <!-- Self-hosted fonts (latin subset) — no external CDN -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD: local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Magoya",
+    "image": "https://www.magoyausa.com/assets/img/poster.jpg",
+    "servesCuisine": "Japanese",
+    "priceRange": "$$",
+    "telephone": "+1-845-469-7874",
+    "faxNumber": "+1-845-469-7743",
+    "url": "https://www.magoyausa.com/index.html",
+    "hasMenu": "https://www.magoyausa.com/menu.html",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "41 Brookside Ave",
+      "addressLocality": "Chester",
+      "addressRegion": "NY",
+      "postalCode": "10918",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.352623, "longitude": -74.277283 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "12:00", "closes": "21:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "12:00", "closes": "21:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "21:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "12:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "21:00" }
+    ],
+    "sameAs": [
+      "https://www.yelp.com/biz/magoya-japanese-restaurant-chester",
+      "https://www.grubhub.com/restaurant/magoya-japanese-restaurant-41-brookside-ave-chester/1307865"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR (5.1) ============ -->
+  <header class="navbar" data-transparent="true">
+    <a class="navbar__logo" href="index.html">MAGOYA</a>
+
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="todays-special.html">Today's Special</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="catering.html">Catering</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="navbar__right">
+      <!-- Reserve CTA — TODO: swap for OpenTable/Resy embed -->
+      <a class="btn btn-glass liquid-glass navbar__reserve" href="tel:+18454697874">Reserve</a>
+      <a class="icon-btn liquid-glass navbar__map" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener" aria-label="Get directions" title="Get directions">
+        <i data-lucide="map-pin"></i>
+      </a>
+      <button class="navbar__burger liquid-glass" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon-menu" data-lucide="menu"></i>
+        <i class="icon-x" data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU (5.2) ============ -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="todays-special.html">Today's Special</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a class="btn btn-solid" href="tel:+18454697874">Reserve</a>
+      <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </nav>
+
+  <main id="content">
+
+    <!-- ============ A) HERO (7.1) ============ -->
+    <section class="hero" aria-label="Introduction">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/img/poster.jpg">
+        <source src="assets/video/hero.mp4" type="video/mp4" />
+      </video>
+      <img class="hero__poster" src="assets/img/poster.jpg" alt="A wooden board of fresh sushi and sashimi lit by candlelight" />
+      <div class="hero__blur" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <ul class="hero__meta animate-blur-fade-up" style="animation-delay:.3s">
+          <li><i data-lucide="map-pin"></i> Chester, NY</li>
+          <li><i data-lucide="utensils-crossed"></i> Sushi · Sashimi · Japanese Kitchen</li>
+          <li><i data-lucide="chef-hat"></i> Chef Kenny · 25+ years</li>
+        </ul>
+
+        <h1 class="hero__title serif animate-blur-fade-up" style="animation-delay:.4s">
+          The art of Japanese dining,
+          <span class="line-2 italic">where East meets West.</span>
+        </h1>
+
+        <p class="hero__desc animate-blur-fade-up" style="animation-delay:.5s">
+          Hand-crafted sushi, sashimi and Japanese entrées from Chef Kenny — twenty-five
+          years of fusing Eastern tradition with Western technique in the heart of the
+          Hudson Valley.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn-solid animate-blur-fade-up" style="animation-delay:.6s" href="menu.html">
+            View Menu <i data-lucide="arrow-right"></i>
+          </a>
+          <!-- TODO: swap for OpenTable/Resy embed -->
+          <a class="btn btn-glass liquid-glass animate-blur-fade-up" style="animation-delay:.7s" href="tel:+18454697874">
+            Reserve a Table
+          </a>
+        </div>
+
+        <a class="hero__scroll animate-blur-fade-up" style="animation-delay:.8s" href="#story">
+          Scroll to explore <i data-lucide="chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ B) STORY-SCROLL (6.1) ============ -->
+    <div class="flow" id="story">
+      <!-- 01 -->
+      <section class="flow-section flow-section--a" data-flow-section>
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">01 — The chef</span>
+          </div>
+          <h2 class="flow-title serif">Kenny.</h2>
+          <p class="flow-body">
+            Twenty-five years behind the counter. Chef and owner Kenny built Magoya on a single
+            belief — that Japanese cooking is a craft, not a formula. Every cut, every grain of
+            rice, every plate leaves his hands with intention.
+          </p>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="flow-section flow-section--b" data-flow-section>
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">02 — The philosophy</span>
+          </div>
+          <h2 class="flow-title serif">East meets <span class="italic">West.</span></h2>
+          <div>
+            <p class="flow-body">
+              Eastern tradition, Western technique. Magoya's kitchen borrows from both worlds to
+              create dishes you won't find anywhere else in the valley.
+            </p>
+            <div class="flow-triple">
+              <div>
+                <h4 class="serif">Sushi &amp; Sashimi</h4>
+                <p>The freshest cuts, cut to order.</p>
+              </div>
+              <div>
+                <h4 class="serif">Robata &amp; Teriyaki</h4>
+                <p>Fire, smoke, and Western flavor.</p>
+              </div>
+              <div>
+                <h4 class="serif">Signature Rolls</h4>
+                <p>Kenny's own East–West creations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="flow-section flow-section--c" data-flow-section>
+        <img class="flow-bg" src="assets/img/dishes/table-spread.jpg" alt="" aria-hidden="true" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">03 — The table</span>
+          </div>
+          <h2 class="flow-title serif">Come hungry.</h2>
+          <div>
+            <p class="flow-body">
+              Dine in, order takeout, or bring Magoya to your next event. We're at 41 Brookside
+              Ave, Chester NY — open for lunch and dinner.
+            </p>
+            <div class="flow-actions">
+              <a class="btn btn-solid" href="menu.html">See the full menu <i data-lucide="arrow-right"></i></a>
+              <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Get directions</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ C) SIGNATURE DISHES (7.1-C) ============ -->
+    <section class="signature section">
+      <div class="container">
+        <span class="eyebrow section-label reveal">The signatures</span>
+        <h2 class="serif reveal" style="font-size:var(--step-3); max-width:14ch;" data-delay="60">
+          Six plates that made <span class="italic amber-2">Magoya.</span>
+        </h2>
+
+        <div class="sig-grid" style="margin-top:clamp(2rem,4vw,3.5rem)">
+          <article class="sig-card reveal">
+            <div class="sig-card__media"><img src="assets/img/dishes/magoya-roll.jpg" alt="Magoya Roll" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Magoya Roll</span><span class="sig-card__price">$14.95</span></div>
+            <p class="sig-card__desc">Our namesake: yellowtail, salmon, crab, avocado &amp; house sauce.</p>
+          </article>
+
+          <article class="sig-card reveal" data-delay="60">
+            <div class="sig-card__media"><img src="assets/img/dishes/chester-roll.jpg" alt="Chester Roll" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Chester Roll</span><span class="sig-card__price">$15.95</span></div>
+            <p class="sig-card__desc">Real crab, masago, spicy mayo, topped with tempura flake.</p>
+          </article>
+
+          <article class="sig-card reveal" data-delay="120">
+            <div class="sig-card__media"><img src="assets/img/dishes/dragon-roll.jpg" alt="Dragon Roll" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Dragon Roll</span><span class="sig-card__price">$13.95</span></div>
+            <p class="sig-card__desc">Crab, avocado, cucumber, crowned with eel.</p>
+          </article>
+
+          <article class="sig-card reveal">
+            <div class="sig-card__media"><img src="assets/img/dishes/spider-roll.jpg" alt="Spider Roll" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Spider Roll</span><span class="sig-card__price">$13.95</span></div>
+            <p class="sig-card__desc">Whole soft-shell crab, masago, cucumber, avocado.</p>
+          </article>
+
+          <article class="sig-card reveal" data-delay="60">
+            <div class="sig-card__media"><img src="assets/img/dishes/hwe-dup-bap.jpg" alt="Hwe Dup-Bap" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Hwe Dup-Bap</span><span class="sig-card__price">$22.95</span></div>
+            <p class="sig-card__desc">Fresh sashimi &amp; vegetables over rice, special sauce.</p>
+          </article>
+
+          <article class="sig-card reveal" data-delay="120">
+            <div class="sig-card__media"><img src="assets/img/dishes/tuna-lover.jpg" alt="Tuna Lover" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" /></div>
+            <div class="sig-card__row"><span class="sig-card__name">Tuna Lover</span><span class="sig-card__price">$32.95</span></div>
+            <p class="sig-card__desc">Tuna sushi, sashimi and a spicy tuna roll for the purist.</p>
+          </article>
+        </div>
+
+        <div class="reveal" style="margin-top:clamp(2.5rem,5vw,4rem)">
+          <a class="btn btn-glass liquid-glass" href="menu.html">Explore the full menu <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D) GALLERY STRIP (6.3) ============ -->
+    <section class="gallery-strip" aria-label="Gallery preview">
+      <div class="container">
+        <span class="eyebrow section-label reveal">Inside Magoya</span>
+        <h2 class="serif reveal" style="font-size:var(--step-3);" data-delay="60">A room built for the meal.</h2>
+      </div>
+      <div class="strip-track" aria-hidden="false">
+        <img src="assets/img/gallery/strip-dining-room.jpg" alt="Warm dining room interior" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <img src="assets/img/gallery/strip-nigiri.jpg" alt="Nigiri close-up" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <img src="assets/img/gallery/strip-bar.jpg" alt="Restaurant bar seating" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <img src="assets/img/gallery/strip-board.jpg" alt="Assorted sushi board" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <img src="assets/img/gallery/strip-sashimi.jpg" alt="Sashimi plate" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <img src="assets/img/gallery/strip-table.jpg" alt="Candlelit table setting" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+      </div>
+      <div class="container" style="margin-top:2rem; margin-bottom:0;">
+        <a class="btn btn-glass liquid-glass reveal" href="gallery.html">View the gallery <i data-lucide="arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- ============ E) LOCATION TEASER (7.1-E) ============ -->
+    <section class="location section">
+      <div class="container location__grid">
+        <div>
+          <span class="eyebrow section-label reveal">Find us</span>
+          <h2 class="serif reveal" style="font-size:var(--step-3); max-width:16ch;" data-delay="60">
+            41 Brookside Ave, <span class="italic amber-2">Chester.</span>
+          </h2>
+          <p class="lead reveal" data-delay="120" style="margin-top:1.25rem;">
+            In the heart of the Hudson Valley — open for lunch and dinner, six days a week.
+          </p>
+          <div class="hero__cta reveal" data-delay="180" style="margin-top:1.75rem;">
+            <a class="btn btn-solid" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Get directions <i data-lucide="arrow-right"></i></a>
+            <a class="btn btn-glass liquid-glass" href="tel:+18454697874"><i data-lucide="phone"></i> (845) 469-7874</a>
+          </div>
+        </div>
+
+        <div class="reveal" data-delay="120">
+          <span class="eyebrow">Hours</span>
+          <dl class="location__hours">
+            <dt>Mon</dt><dd>12:00 – 21:30</dd>
+            <dt>Tue</dt><dd class="closed">Closed</dd>
+            <dt>Wed</dt><dd>12:00 – 21:30</dd>
+            <dt>Thu</dt><dd>12:00 – 21:30</dd>
+            <dt>Fri</dt><dd>12:00 – 22:00</dd>
+            <dt>Sat</dt><dd>12:00 – 22:00</dd>
+            <dt>Sun</dt><dd>12:00 – 21:00</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (5.6) ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h2 class="serif">MAGOYA</h2>
+        <p class="muted">Sushi, sashimi and Japanese kitchen — where East meets West, in the Hudson Valley.</p>
+        <div class="footer__social">
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Facebook" title="Facebook"><i data-lucide="facebook"></i></a>
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Instagram" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a class="icon-btn liquid-glass" href="https://www.yelp.com/biz/magoya-japanese-restaurant-chester" target="_blank" rel="noopener" aria-label="Yelp" title="Yelp"><i data-lucide="star"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="todays-special.html">Today's Special</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <ul>
+          <li><span>41 Brookside Ave</span></li>
+          <li><span>Chester, NY 10918</span></li>
+          <li><a href="tel:+18454697874">Tel (845) 469-7874</a></li>
+          <li><span>Fax (845) 469-7743</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon–Thu · 12:00–21:30</span></li>
+          <li><span>Fri–Sat · 12:00–22:00</span></li>
+          <li><span>Sun · 12:00–21:00</span></li>
+          <li><span class="amber">Tue · Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2025 Magoya. All rights reserved.</span>
+      <span>Chester, NY · Hudson Valley</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script defer src="assets/js/lib/gsap.min.js"></script>
+  <script defer src="assets/js/lib/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lib/lenis.min.js"></script>
+  <script defer src="assets/js/lib/lucide.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</body>
+</html>

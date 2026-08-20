@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>About Chef Kenny — Magoya Japanese Restaurant, Chester NY</title>
+  <meta name="description" content="Meet Chef Kenny — twenty-five years behind the counter, fusing Japanese tradition with Western technique at Magoya in Chester, NY." />
+  <!-- BASE URL: https://www.magoyausa.com — change here (and JSON-LD below) for staging -->
+  <link rel="canonical" href="https://www.magoyausa.com/about.html" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Chef Kenny — Magoya Japanese Restaurant" />
+  <meta property="og:description" content="Twenty-five years behind the counter — where Eastern tradition meets Western technique in the Hudson Valley." />
+  <meta property="og:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Chef Kenny — Magoya Japanese Restaurant" />
+  <meta name="twitter:description" content="Meet Chef Kenny at Magoya, Chester NY — East meets West." />
+  <meta name="twitter:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+
+  <!-- Fonts -->
+  <!-- Self-hosted fonts (latin subset) — no external CDN -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD: AboutPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Chef Kenny — Magoya",
+    "url": "https://www.magoyausa.com/about.html",
+    "about": {
+      "@type": "Restaurant",
+      "name": "Magoya",
+      "servesCuisine": "Japanese",
+      "priceRange": "$$",
+      "telephone": "+1-845-469-7874",
+      "url": "https://www.magoyausa.com/index.html",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41 Brookside Ave",
+        "addressLocality": "Chester",
+        "addressRegion": "NY",
+        "postalCode": "10918",
+        "addressCountry": "US"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <a class="navbar__logo" href="index.html">MAGOYA</a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="about.html" aria-current="page">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="todays-special.html">Today's Special</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="catering.html">Catering</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="navbar__right">
+      <!-- TODO: swap for OpenTable/Resy embed -->
+      <a class="btn btn-glass liquid-glass navbar__reserve" href="tel:+18454697874">Reserve</a>
+      <a class="icon-btn liquid-glass navbar__map" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener" aria-label="Get directions" title="Get directions">
+        <i data-lucide="map-pin"></i>
+      </a>
+      <button class="navbar__burger liquid-glass" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon-menu" data-lucide="menu"></i>
+        <i class="icon-x" data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="todays-special.html">Today's Special</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a class="btn btn-solid" href="tel:+18454697874">Reserve</a>
+      <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="about-hero" aria-label="About Chef Kenny">
+    <div class="container about-hero__grid">
+      <div class="about-hero__media reveal">
+        <img src="assets/img/about/chef.jpg" alt="Chef preparing sushi behind the counter" loading="eager" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+      </div>
+      <div class="reveal" data-delay="80">
+        <span class="eyebrow">The chef</span>
+        <h1 class="serif">Chef Kenny</h1>
+        <p>Twenty-five years behind the counter — a Japanese chef bringing Eastern tradition and Western technique to the heart of the Hudson Valley.</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="content">
+
+    <!-- ============ STORY-SCROLL ============ -->
+    <div class="flow" id="story">
+      <!-- 01 -->
+      <section class="flow-section flow-section--a" data-flow-section>
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">01 — The chef</span>
+          </div>
+          <h2 class="flow-title serif">Kenny.</h2>
+          <p class="flow-body">
+            Chef and owner Kenny has spent more than twenty-five years behind the sushi
+            counter. Raised in the Japanese kitchen and now cooking in Chester, New York, he
+            built Magoya on a single belief — that Japanese cooking is a craft, not a formula.
+            Every cut, every grain of rice, every plate leaves his hands with intention.
+          </p>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="flow-section flow-section--b" data-flow-section>
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">02 — The philosophy</span>
+          </div>
+          <h2 class="flow-title serif">East meets <span class="italic">West.</span></h2>
+          <div>
+            <p class="flow-body">
+              Magoya's kitchen borrows from two worlds. Eastern tradition sets the foundation —
+              the discipline of the knife, the balance of a plate, the respect for the fish.
+              Western technique opens the door to flavors you won't find anywhere else in the
+              valley. The result is a menu that is unmistakably Kenny's own.
+            </p>
+            <div class="flow-triple">
+              <div>
+                <h4 class="serif">Sushi &amp; Sashimi</h4>
+                <p>The freshest cuts, cut to order.</p>
+              </div>
+              <div>
+                <h4 class="serif">Robata &amp; Teriyaki</h4>
+                <p>Fire, smoke, and Western flavor.</p>
+              </div>
+              <div>
+                <h4 class="serif">Signature Rolls</h4>
+                <p>Kenny's own East–West creations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="flow-section flow-section--c" data-flow-section>
+        <img class="flow-bg" src="assets/img/about/style-bg.jpg" alt="" aria-hidden="true" loading="lazy" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'" />
+        <div class="flow-inner">
+          <div class="flow-inner__top">
+            <span class="flow-index">03 — The Magoya style</span>
+          </div>
+          <h2 class="flow-title serif">The style.</h2>
+          <div>
+            <p class="flow-body">
+              Beyond sushi and sashimi, Magoya is known for its own signature rolls and a
+              rotating table of specials. A curated selection of fine wines, sake and beer
+              rounds out every meal. Dine in, take out, or let us cater your next event.
+            </p>
+            <div class="flow-actions">
+              <a class="btn btn-solid" href="menu.html">View the menu <i data-lucide="arrow-right"></i></a>
+              <a class="btn btn-glass liquid-glass" href="contact.html">Contact us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ CLOSING BAND ============ -->
+    <section class="closing-band section">
+      <div class="container">
+        <span class="eyebrow">Come hungry</span>
+        <h2 class="serif" style="margin-top:.5rem;">Come see what <span class="italic amber-2">East meets West</span> tastes like.</h2>
+        <div class="closing-band__actions">
+          <a class="btn btn-solid" href="menu.html">Explore the menu <i data-lucide="arrow-right"></i></a>
+          <a class="btn btn-glass liquid-glass" href="contact.html">Find us &amp; hours</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h2 class="serif">MAGOYA</h2>
+        <p class="muted">Sushi, sashimi and Japanese kitchen — where East meets West, in the Hudson Valley.</p>
+        <div class="footer__social">
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Facebook" title="Facebook"><i data-lucide="facebook"></i></a>
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Instagram" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a class="icon-btn liquid-glass" href="https://www.yelp.com/biz/magoya-japanese-restaurant-chester" target="_blank" rel="noopener" aria-label="Yelp" title="Yelp"><i data-lucide="star"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="todays-special.html">Today's Special</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <ul>
+          <li><span>41 Brookside Ave</span></li>
+          <li><span>Chester, NY 10918</span></li>
+          <li><a href="tel:+18454697874">Tel (845) 469-7874</a></li>
+          <li><span>Fax (845) 469-7743</span></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon–Thu · 12:00–21:30</span></li>
+          <li><span>Fri–Sat · 12:00–22:00</span></li>
+          <li><span>Sun · 12:00–21:00</span></li>
+          <li><span class="amber">Tue · Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2025 Magoya. All rights reserved.</span>
+      <span>Chester, NY · Hudson Valley</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script defer src="assets/js/lib/gsap.min.js"></script>
+  <script defer src="assets/js/lib/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lib/lenis.min.js"></script>
+  <script defer src="assets/js/lib/lucide.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/about.js"></script>
+</body>
+</html>

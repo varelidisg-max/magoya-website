@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Today's Specials — Magoya Japanese Restaurant, Chester NY</title>
+  <meta name="description" content="This week's chef's specials at Magoya in Chester, NY — a rotating board of seasonal sushi, sashimi and Japanese plates. Call to confirm today's menu." />
+  <!-- BASE URL: https://www.magoyausa.com — change here (and JSON-LD below) for staging -->
+  <link rel="canonical" href="https://www.magoyausa.com/todays-special.html" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Today's Specials — Magoya Japanese Restaurant" />
+  <meta property="og:description" content="A rotating board of seasonal sushi, sashimi and Japanese plates at Magoya, Chester NY." />
+  <meta property="og:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Today's Specials — Magoya Japanese Restaurant" />
+  <meta name="twitter:description" content="This week's chef's specials at Magoya, Chester NY." />
+  <meta name="twitter:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+
+  <!-- Fonts -->
+  <!-- Self-hosted fonts (latin subset) — no external CDN -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<!--
+  NOTE FOR THE OWNER:
+  This page is updated BY HAND. There is no database and no automatic feed.
+  To change the specials, edit the block marked "EDIT SPECIALS HERE" below,
+  then update the date. Nothing else on the page needs to change.
+-->
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <a class="navbar__logo" href="index.html">MAGOYA</a>
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="todays-special.html" aria-current="page">Today's Special</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="catering.html">Catering</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="navbar__right">
+      <!-- TODO: swap for OpenTable/Resy embed -->
+      <a class="btn btn-glass liquid-glass navbar__reserve" href="tel:+18454697874">Reserve</a>
+      <a class="icon-btn liquid-glass navbar__map" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener" aria-label="Get directions" title="Get directions">
+        <i data-lucide="map-pin"></i>
+      </a>
+      <button class="navbar__burger liquid-glass" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon-menu" data-lucide="menu"></i>
+        <i class="icon-x" data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="todays-special.html" aria-current="page">Today's Special</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a class="btn btn-solid" href="tel:+18454697874">Reserve</a>
+      <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </nav>
+
+  <main id="content" class="specials container">
+
+    <header class="page-head" style="padding:0;">
+      <span class="eyebrow">Chester, NY</span>
+      <h1 class="serif" style="margin-top:.75rem;">Today's Specials</h1>
+      <p>A rotating board straight from Chef Kenny's counter — seasonal cuts and off-menu plates while they last.</p>
+      <!-- EDIT THE DATE BY HAND whenever you refresh the specials below -->
+      <p class="specials-date">Week of <span>April 14</span></p>
+    </header>
+
+    <div class="specials-board reveal">
+
+      <!-- ============ EDIT SPECIALS HERE ============ -->
+      <!-- Copy a .special item block, change name / price / desc. Update the date above. -->
+      <!-- EXAMPLE CONTENT — replace with the real specials of the week. -->
+
+      <div class="menu-item special">
+        <div class="price-row"><span class="name">Bluefin Toro Nigiri</span><span class="leader"></span><span class="price">$12.95</span></div>
+        <p class="menu-item__desc">Two pieces of fatty bluefin tuna belly, brushed with nikiri. Two per order.</p>
+      </div>
+
+      <div class="menu-item special">
+        <div class="price-row"><span class="name">Seasonal Chirashi</span><span class="leader"></span><span class="price">$29.95</span></div>
+        <p class="menu-item__desc">Chef's selection of the day's freshest sliced fish over seasoned sushi rice.</p>
+      </div>
+
+      <div class="menu-item special">
+        <div class="price-row"><span class="name">Grilled Hamachi Kama</span><span class="leader"></span><span class="price">$15.95</span></div>
+        <p class="menu-item__desc">Oven-roasted yellowtail collar with ponzu and grated daikon.</p>
+      </div>
+
+      <!-- ============ END SPECIALS ============ -->
+
+      <p class="specials-note">Specials rotate — <a href="tel:+18454697874">call us</a> to confirm today's menu.</p>
+    </div>
+
+  </main>
+
+  <!-- ============ CLOSING BAND ============ -->
+  <section class="closing-band section">
+    <div class="container">
+      <span class="eyebrow">Hungry now?</span>
+      <h2 class="serif" style="margin-top:.5rem;">The full table is always waiting.</h2>
+      <div class="closing-band__actions">
+        <a class="btn btn-solid" href="menu.html">See the full menu <i data-lucide="arrow-right"></i></a>
+        <!-- TODO: swap for OpenTable/Resy embed -->
+        <a class="btn btn-glass liquid-glass" href="tel:+18454697874">Reserve</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h2 class="serif">MAGOYA</h2>
+        <p class="muted">Sushi, sashimi and Japanese kitchen — where East meets West, in the Hudson Valley.</p>
+        <div class="footer__social">
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Facebook" title="Facebook"><i data-lucide="facebook"></i></a>
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Instagram" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a class="icon-btn liquid-glass" href="https://www.yelp.com/biz/magoya-japanese-restaurant-chester" target="_blank" rel="noopener" aria-label="Yelp" title="Yelp"><i data-lucide="star"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="todays-special.html">Today's Special</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <ul>
+          <li><span>41 Brookside Ave</span></li>
+          <li><span>Chester, NY 10918</span></li>
+          <li><a href="tel:+18454697874">Tel (845) 469-7874</a></li>
+          <li><span>Fax (845) 469-7743</span></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon–Thu · 12:00–21:30</span></li>
+          <li><span>Fri–Sat · 12:00–22:00</span></li>
+          <li><span>Sun · 12:00–21:00</span></li>
+          <li><span class="amber">Tue · Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2025 Magoya. All rights reserved.</span>
+      <span>Chester, NY · Hudson Valley</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script defer src="assets/js/lib/gsap.min.js"></script>
+  <script defer src="assets/js/lib/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lib/lenis.min.js"></script>
+  <script defer src="assets/js/lib/lucide.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>

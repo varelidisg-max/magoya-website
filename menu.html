@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Menu — Magoya Japanese Restaurant, Chester NY</title>
+  <meta name="description" content="The full Magoya menu — appetizers, sushi & sashimi, signature rolls, teriyaki, tempura, katsu and more. Hand-crafted Japanese cooking in Chester, NY." />
+  <!-- BASE URL: https://www.magoyausa.com — change here (and JSON-LD below) for staging -->
+  <link rel="canonical" href="https://www.magoyausa.com/menu.html" />
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Menu — Magoya Japanese Restaurant, Chester NY" />
+  <meta property="og:description" content="Appetizers, sushi & sashimi, signature rolls, teriyaki, tempura and more — the full Magoya menu." />
+  <meta property="og:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Menu — Magoya Japanese Restaurant, Chester NY" />
+  <meta name="twitter:description" content="The full Magoya menu — Japanese cooking in Chester, NY." />
+  <meta name="twitter:image" content="https://www.magoyausa.com/assets/img/poster.jpg" />
+
+  <!-- Fonts -->
+  <!-- Self-hosted fonts (latin subset) — no external CDN -->
+  <link rel="stylesheet" href="assets/css/fonts.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD: Menu -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "name": "Magoya Menu",
+    "inLanguage": "en",
+    "url": "https://www.magoyausa.com/menu.html",
+    "provider": {
+      "@type": "Restaurant",
+      "name": "Magoya",
+      "servesCuisine": "Japanese",
+      "priceRange": "$$",
+      "telephone": "+1-845-469-7874",
+      "url": "https://www.magoyausa.com/index.html",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41 Brookside Ave",
+        "addressLocality": "Chester",
+        "addressRegion": "NY",
+        "postalCode": "10918",
+        "addressCountry": "US"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <a class="navbar__logo" href="index.html">MAGOYA</a>
+
+    <nav class="navbar__links" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="todays-special.html">Today's Special</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="catering.html">Catering</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="navbar__right">
+      <!-- TODO: swap for OpenTable/Resy embed -->
+      <a class="btn btn-glass liquid-glass navbar__reserve" href="tel:+18454697874">Reserve</a>
+      <a class="icon-btn liquid-glass navbar__map" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener" aria-label="Get directions" title="Get directions">
+        <i data-lucide="map-pin"></i>
+      </a>
+      <button class="navbar__burger liquid-glass" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon-menu" data-lucide="menu"></i>
+        <i class="icon-x" data-lucide="x"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html" aria-current="page">Menu</a></li>
+      <li><a href="todays-special.html">Today's Special</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="catering.html">Catering</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a class="btn btn-solid" href="tel:+18454697874">Reserve</a>
+      <a class="btn btn-glass liquid-glass" href="https://maps.app.goo.gl/BztBBGowsiQV2HUU9" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HEAD ============ -->
+  <header class="page-head">
+    <div class="container">
+      <span class="eyebrow">Chester, NY</span>
+      <h1 class="serif" style="margin-top:.75rem;">Menu</h1>
+      <p>Sushi, sashimi and Japanese kitchen — East meets West, plate by plate. Every cut made to order by Chef Kenny.</p>
+    </div>
+  </header>
+
+  <!-- ============ CATEGORY NAV (scroll-spy) ============ -->
+  <div class="menu-cats">
+    <nav class="menu-cats__track" aria-label="Menu categories">
+      <a href="#appetizers">Appetizers</a>
+      <a href="#soup">Soup</a>
+      <a href="#salad">Salad</a>
+      <a href="#noodle">Noodle</a>
+      <a href="#donburi">Donburi</a>
+      <a href="#house-special">House Special</a>
+      <a href="#sushi-bar">Sushi Bar</a>
+      <a href="#teriyaki">Teriyaki</a>
+      <a href="#tempura">Tempura</a>
+      <a href="#special-rolls">Special Rolls</a>
+      <a href="#rolls">Rolls</a>
+      <a href="#dragon">Dragon Series</a>
+      <a href="#box">Box Combos</a>
+      <a href="#katsu">Katsu</a>
+      <a href="#sushi-sashimi">Sushi &amp; Sashimi</a>
+      <a href="#a-la-carte">À la Carte</a>
+    </nav>
+  </div>
+
+  <main id="content" class="container">
+
+    <!-- APPETIZERS -->
+    <section class="menu-section" id="appetizers">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">01</span>
+        <h2 class="serif">Appetizers</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Shumai</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Japanese style dumplings, steamed or fried.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Gyoza</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">5 pcs beef &amp; vegetable dumplings, deep fried.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Edamame</span><span class="leader"></span><span class="price">$4.95</span></div><p class="menu-item__desc">Half-boiled fresh soy beans.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Yakidori</span><span class="leader"></span><span class="price">$8.95</span></div><p class="menu-item__desc">Skewers of chicken broiled in teriyaki sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Negimayaki</span><span class="leader"></span><span class="price">$10.95</span></div><p class="menu-item__desc">Scallion rolled in thinly sliced beef, teriyaki sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sunomono</span><span class="leader"></span><span class="price">$10.95</span></div><p class="menu-item__desc">Assortment of sashimi in vinegar sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp Tempura</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">Lightly fried 2 shrimp &amp; 3 vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Soft Shell Crab</span><span class="leader"></span><span class="price">$10.95</span></div><p class="menu-item__desc">Lightly fried soft-shell crab, house special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Dynamite</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Scallops or green mussels, masago, onion, spicy sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Oshitashi</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Steamed spinach with ponzu sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Tarta</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Tuna, masago, mango, onion, olive oil, spicy sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Cucumber Naruto</span><span class="leader"></span><span class="price">$12.95</span></div><p class="menu-item__desc">Tuna, salmon &amp; avocado wrapped in cucumber, special sauce (no rice).</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seafood Pancake</span><span class="leader"></span><span class="price">$17.95</span></div><p class="menu-item__desc">Seafood, scallion &amp; vegetables in wheat flour.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Vegetable Pancake</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Scallion &amp; vegetables in wheat flour.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Tataki</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Seared tuna, ponzu sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Beef Tataki</span><span class="leader"></span><span class="price">$14.95</span></div><p class="menu-item__desc">Seared beef, ponzu sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Kado</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Spicy salmon, avocado, masago, scallion.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Oshinko</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Assorted Japanese pickled radishes &amp; vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Agedashi Tofu</span><span class="leader"></span><span class="price">$5.95</span></div><p class="menu-item__desc">Lightly fried bean curd, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seasoned and Roasted Seaweed</span><span class="leader"></span><span class="price">$3.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Usuzukuri</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Thin-sliced white fish, house ponzu sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Orange Bowl</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Salmon, masago, scallion, spicy sesame oil.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Hamachi Kama</span><span class="leader"></span><span class="price">$14.95</span></div><p class="menu-item__desc">Oven-roasted yellowtail neck.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sashimi (appetizer)</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">9 pieces.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sushi (appetizer)</span><span class="leader"></span><span class="price">$7.95</span></div><p class="menu-item__desc">3 pieces.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Kado</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Spicy tuna, avocado, masago &amp; scallion.</p></div>
+      </div>
+    </section>
+
+    <!-- SOUP -->
+    <section class="menu-section" id="soup">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">02</span>
+        <h2 class="serif">Soup</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Miso Soup</span><span class="leader"></span><span class="price">$2.50</span></div><p class="menu-item__desc">Soy bean with tofu, seaweed &amp; scallion.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Dumpling Soup</span><span class="leader"></span><span class="price">$5.95</span></div><p class="menu-item__desc">Clear soup with dumpling &amp; vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Clam Soup</span><span class="leader"></span><span class="price">$5.95</span></div><p class="menu-item__desc">Clear soup with clam, tofu &amp; vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seaweed Soup</span><span class="leader"></span><span class="price">$5.95</span></div><p class="menu-item__desc">Clear soup with seaweed, shrimp &amp; scallion.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Lobster Soup</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Lobster, tofu, mushroom, fish cake &amp; scallion.</p></div>
+      </div>
+    </section>
+
+    <!-- SALAD -->
+    <section class="menu-section" id="salad">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">03</span>
+        <h2 class="serif">Salad</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Green Salad</span><span class="leader"></span><span class="price">$4.95</span></div><p class="menu-item__desc">Fresh vegetable.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Avocado Salad</span><span class="leader"></span><span class="price">$5.95</span></div><p class="menu-item__desc">Green salad &amp; avocado.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seaweed Salad</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Mixed seaweed.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tofu Salad</span><span class="leader"></span><span class="price">$6.95</span></div><p class="menu-item__desc">Green salad &amp; tofu.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Triple Green Salad</span><span class="leader"></span><span class="price">$8.95</span></div><p class="menu-item__desc">Green salad with seaweed, hijiki &amp; masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Spicy Salad</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">Green salad &amp; fresh fish, house spicy sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Baby Octopus Salad</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">Green salad with baby octopus.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Ika Sansai Salad</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">Marinated broiled squid &amp; mountain vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Spicy Crab Meat Salad</span><span class="leader"></span><span class="price">$9.95</span></div><p class="menu-item__desc">Crab, masago, cucumber, seaweed noodle, spicy mayo.</p></div>
+      </div>
+    </section>
+
+    <!-- NOODLE -->
+    <section class="menu-section" id="noodle">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">04</span>
+        <h2 class="serif">Noodle</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Tempura Udon</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Thick noodle with shrimp tempura in soup.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Nabeyaki Udon</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Thick noodle with chicken &amp; mountain vegetables in soup.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sansai Udon</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Thick noodle with mountain vegetables in soup.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seafood Udon</span><span class="leader"></span><span class="price">$16.95</span></div><p class="menu-item__desc">Thick noodle with seafood &amp; vegetables in soup.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Yaki Udon</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Sautéed noodles with chicken &amp; vegetables.</p></div>
+      </div>
+    </section>
+
+    <!-- DONBURI -->
+    <section class="menu-section" id="donburi">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">05</span>
+        <h2 class="serif">Donburi</h2>
+        <p class="menu-section__note">Served with soup. Vegetable &amp; egg over rice in special sauce.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken</span><span class="leader"></span><span class="price">$13.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Vegetables</span><span class="leader"></span><span class="price">$11.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Bulgoki</span><span class="leader"></span><span class="price">$15.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp</span><span class="leader"></span><span class="price">$15.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seafood</span><span class="leader"></span><span class="price">$16.95</span></div></div>
+      </div>
+    </section>
+
+    <!-- HOUSE SPECIAL -->
+    <section class="menu-section" id="house-special">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">06</span>
+        <h2 class="serif">House Special</h2>
+        <p class="menu-section__note">Served with soup.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Bibim-Bap</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Korean-style mixed vegetables, beef, egg, rice, spicy sauce on side.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Seaweed Bibim-Bap</span><span class="leader"></span><span class="price">$17.95</span></div><p class="menu-item__desc">Seaweed noodle &amp; rice, spicy sauce on side.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Stone Pot Bibim-Bap</span><span class="leader"></span><span class="price">$17.95</span></div><p class="menu-item__desc">Bibim-bap in a sizzling stone pot.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Hwe Dup-Bap</span><span class="leader"></span><span class="price">$22.95</span></div><p class="menu-item__desc">Fresh sashimi &amp; vegetables with rice &amp; special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Bulgoki</span><span class="leader"></span><span class="price">$22.95</span></div><p class="menu-item__desc">Broiled tenderloin of beef, chef's seasonings.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Spicy Tofu</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Soft bean curd with seafood &amp; vegetables in spicy soup, rice.</p></div>
+      </div>
+    </section>
+
+    <!-- SUSHI BAR SPECIAL -->
+    <section class="menu-section" id="sushi-bar">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">07</span>
+        <h2 class="serif">Sushi Bar Special</h2>
+        <p class="menu-section__note">Served with soup.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Unagi Don</span><span class="leader"></span><span class="price">$28.95</span></div><p class="menu-item__desc">Broiled eel in special sauce over sushi rice.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Don</span><span class="leader"></span><span class="price">$26.95</span></div><p class="menu-item__desc">Sliced fresh tuna over sushi rice.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Don</span><span class="leader"></span><span class="price">$26.95</span></div><p class="menu-item__desc">Sliced fresh salmon over sushi rice.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Chirashi</span><span class="leader"></span><span class="price">$26.95</span></div><p class="menu-item__desc">Sliced fresh raw fish over sushi rice.</p></div>
+      </div>
+    </section>
+
+    <!-- TERIYAKI -->
+    <section class="menu-section" id="teriyaki">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">08</span>
+        <h2 class="serif">Teriyaki</h2>
+        <p class="menu-section__note">Served with rice. Broiled with house teriyaki sauce.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken Teriyaki</span><span class="leader"></span><span class="price">$17.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Teriyaki</span><span class="leader"></span><span class="price">$19.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Beef Teriyaki</span><span class="leader"></span><span class="price">$22.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp Teriyaki</span><span class="leader"></span><span class="price">$20.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Scallop Teriyaki</span><span class="leader"></span><span class="price">$24.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tofu Teriyaki</span><span class="leader"></span><span class="price">$16.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken and Shrimp</span><span class="leader"></span><span class="price">$21.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Lobster Teriyaki</span><span class="leader"></span><span class="price">$32.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Asparagus</span><span class="leader"></span><span class="price">$22.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon and Shrimp Teriyaki</span><span class="leader"></span><span class="price">$22.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Vegetable Teriyaki</span><span class="leader"></span><span class="price">$15.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Negimayaki</span><span class="leader"></span><span class="price">$22.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">SSS Teriyaki</span><span class="leader"></span><span class="price">$24.95</span></div><p class="menu-item__desc">Shrimp, scallop, salmon.</p></div>
+      </div>
+    </section>
+
+    <!-- TEMPURA -->
+    <section class="menu-section" id="tempura">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">09</span>
+        <h2 class="serif">Tempura</h2>
+        <p class="menu-section__note">Served with rice.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp Tempura</span><span class="leader"></span><span class="price">$19.95</span></div><p class="menu-item__desc">5 shrimp &amp; 4 vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Vegetable Tempura</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">10 vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Soft Shell Crab</span><span class="leader"></span><span class="price">$21.95</span></div><p class="menu-item__desc">3 soft-shell crab, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken Tempura</span><span class="leader"></span><span class="price">$17.95</span></div><p class="menu-item__desc">5 chicken &amp; 4 vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Mixed Tempura</span><span class="leader"></span><span class="price">$20.95</span></div><p class="menu-item__desc">3 shrimp, 2 chicken, 2 crab stick &amp; 4 vegetables.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Tempura</span><span class="leader"></span><span class="price">$18.95</span></div><p class="menu-item__desc">5 salmon &amp; 4 vegetables.</p></div>
+      </div>
+    </section>
+
+    <!-- SPECIAL ROLLS -->
+    <section class="menu-section" id="special-rolls">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">10</span>
+        <h2 class="serif">Special Rolls</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">1 · Magoya Roll</span><span class="leader"></span><span class="price">$14.95</span></div><p class="menu-item__desc">Yellowtail, salmon, tamago, hijiki, crab, avocado, yamagobo, masago, lettuce, cucumber, house sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">2 · Chester Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Real crab, masago, scallion, spicy mayo, topped with tempura flake.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">3 · Spider Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Whole soft-shell crab, masago, cucumber, avocado, house sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">4 · Tiger Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Crab, avocado, cucumber, hijiki, with shrimp &amp; avocado, house sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">5 · Yama Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Shrimp tempura, hijiki, avocado, topped with spicy tuna, masago, tempura flake.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">6 · American Dream Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Shrimp tempura, cream cheese, topped with spicy salmon &amp; tempura flake.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">7 · Beach Roll</span><span class="leader"></span><span class="price">$11.95</span></div><p class="menu-item__desc">Shrimp tempura, avocado, topped with masago, spicy mayo.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">8 · Tuna Fashion Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Spicy tuna, tempura flake, with tuna, avocado, masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">9 · Salmon Fashion Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Spicy salmon, tempura flake, with salmon, avocado, masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">10 · Touch Down Roll</span><span class="leader"></span><span class="price">$19.95</span></div><p class="menu-item__desc">Soft-shell crab, scallion, masago, spicy sauce, topped with tuna &amp; salmon.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">11 · Volcano Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Cooked yellowtail, asparagus, hijiki, topped with spicy tuna &amp; masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">12 · Caribbean Roll</span><span class="leader"></span><span class="price">$12.95</span></div><p class="menu-item__desc">Tuna avocado, topped with banana tempura, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">13 · Mango Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Smoked salmon, asparagus, cucumber, topped with fresh mango, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">14 · Rose Roll</span><span class="leader"></span><span class="price">$12.95</span></div><p class="menu-item__desc">Spicy tuna, crab, masago, avocado wrapped in mango (no rice).</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">15 · Cucumber Naruto</span><span class="leader"></span><span class="price">$12.95</span></div><p class="menu-item__desc">Tuna, radish, salmon, avocado wrapped in cucumber (no rice).</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">16 · Dynamite Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Apple, asparagus, cucumber, topped with grilled crab, masago, scallion, spicy mayo.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">17 · Rainbow Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Crab, avocado, cucumber, topped with white fish, tuna, salmon.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">18 · Sumo Roll</span><span class="leader"></span><span class="price">$14.95</span></div><p class="menu-item__desc">Asparagus, cucumber, cream cheese, topped with smoked salmon &amp; avocado.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">19 · Samurai Roll</span><span class="leader"></span><span class="price">$18.95</span></div><p class="menu-item__desc">California roll topped with spicy tuna, masago, scallion, spicy mayo, fried onion.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">20 · Baked Lobster Roll</span><span class="leader"></span><span class="price">$18.95</span></div><p class="menu-item__desc">Baked lobster, topped with spicy tuna, masago, scallion, spicy mayo.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">21 · Sweet Potato Ball Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Shrimp, lettuce, cucumber, avocado, topped with mashed sweet potato &amp; crunch, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">22 · Tropical Roll</span><span class="leader"></span><span class="price">$16.95</span></div><p class="menu-item__desc">Deep-fried eel, asparagus, avocado, topped with baked fish, crab, masago, scallion, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">23 · Fantastic Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Banana tempura roll topped with spicy tuna &amp; masago, special sauce.</p></div>
+      </div>
+    </section>
+
+    <!-- ROLL -->
+    <section class="menu-section" id="rolls">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">11</span>
+        <h2 class="serif">Roll</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">California Roll</span><span class="leader"></span><span class="price">$5.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Roll</span><span class="leader"></span><span class="price">$5.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Roll</span><span class="leader"></span><span class="price">$5.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Skin Roll</span><span class="leader"></span><span class="price">$5.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Alaskan Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Eel &amp; Avocado Roll</span><span class="leader"></span><span class="price">$8.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp Tempura Roll</span><span class="leader"></span><span class="price">$8.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Philadelphia Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Yellowtail Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Spicy Tuna Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Spicy Salmon Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Boston Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">AAC Roll</span><span class="leader"></span><span class="price">$4.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Bulgoki Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken Tempura Roll</span><span class="leader"></span><span class="price">$7.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Hijiki &amp; Asparagus Roll</span><span class="leader"></span><span class="price">$5.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">New York Roll</span><span class="leader"></span><span class="price">$6.95</span></div></div>
+      </div>
+    </section>
+
+    <!-- DRAGON SERIES -->
+    <section class="menu-section" id="dragon">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">12</span>
+        <h2 class="serif">Dragon Series</h2>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Dragon Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Crab, avocado, cucumber, masago, topped with eel, special sauce.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Red Dragon Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Eel &amp; avocado, topped with spicy tuna.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Green Dragon Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Eel, crab, cucumber, topped with avocado &amp; masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">White Dragon Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Eel, cucumber, tobiko, scallion, topped with spicy white tuna &amp; tempura flake.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Black Dragon Roll</span><span class="leader"></span><span class="price">$13.95</span></div><p class="menu-item__desc">Eel, avocado, cucumber, topped with hijiki &amp; special flakes.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Dragon Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Eel, avocado, topped with tuna &amp; masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Dragon Roll</span><span class="leader"></span><span class="price">$15.95</span></div><p class="menu-item__desc">Eel, avocado, topped with salmon &amp; masago.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">King Dragon Roll</span><span class="leader"></span><span class="price">$21.95</span></div><p class="menu-item__desc">Spicy tuna, tempura flake, topped with whole eel.</p></div>
+      </div>
+    </section>
+
+    <!-- BOX COMBINATION -->
+    <section class="menu-section" id="box">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">13</span>
+        <h2 class="serif">Box Combination</h2>
+        <p class="menu-section__note">Served with soup.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Box Combo A</span><span class="leader"></span><span class="price">$23.95</span></div><p class="menu-item__desc">Chicken teriyaki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Box Combo B</span><span class="leader"></span><span class="price">$28.95</span></div><p class="menu-item__desc">Bulgoki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Box Combo C</span><span class="leader"></span><span class="price">$26.95</span></div><p class="menu-item__desc">Negimayaki, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Box Combo D</span><span class="leader"></span><span class="price">$28.95</span></div><p class="menu-item__desc">Sushi &amp; sashimi, tempura, California roll, gyoza, shumai &amp; salad.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Box Combo E</span><span class="leader"></span><span class="price">$32.95</span></div><p class="menu-item__desc">Sushi, eel steak, tempura, spicy tuna roll, gyoza, shumai &amp; salad.</p></div>
+      </div>
+    </section>
+
+    <!-- KATSU -->
+    <section class="menu-section" id="katsu">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">14</span>
+        <h2 class="serif">Katsu</h2>
+        <p class="menu-section__note">Served with rice. Cutlet with special sauce.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Chicken Breast Katsu</span><span class="leader"></span><span class="price">$17.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp Katsu</span><span class="leader"></span><span class="price">$20.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">White Fish Katsu</span><span class="leader"></span><span class="price">$16.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Beef Katsu</span><span class="leader"></span><span class="price">$22.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Katsu</span><span class="leader"></span><span class="price">$19.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Pork Katsu</span><span class="leader"></span><span class="price">$18.95</span></div></div>
+      </div>
+    </section>
+
+    <!-- SUSHI AND SASHIMI -->
+    <section class="menu-section" id="sushi-sashimi">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">15</span>
+        <h2 class="serif">Sushi and Sashimi</h2>
+        <p class="menu-section__note">Served with soup or salad.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">Sushi</span><span class="leader"></span><span class="price">$22.95</span></div><p class="menu-item__desc">Assorted sliced fresh fish with sushi rice.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sashimi</span><span class="leader"></span><span class="price">$24.95</span></div><p class="menu-item__desc">Variety of sliced raw fish.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Sushi &amp; Sashimi Combination</span><span class="leader"></span><span class="price">$25.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna Lover</span><span class="leader"></span><span class="price">$32.95</span></div><p class="menu-item__desc">4 tuna sushi, 6 tuna sashimi, 1 spicy tuna roll, avocado &amp; tuna on top.</p></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Lover</span><span class="leader"></span><span class="price">$32.95</span></div><p class="menu-item__desc">4 salmon sushi, 6 salmon sashimi, roll, avocado &amp; salmon on top.</p></div>
+      </div>
+    </section>
+
+    <!-- A LA CARTE -->
+    <section class="menu-section" id="a-la-carte">
+      <div class="menu-section__head reveal">
+        <span class="eyebrow">16</span>
+        <h2 class="serif">À la Carte</h2>
+        <p class="menu-section__note">Per piece.</p>
+      </div>
+      <div class="menu-grid reveal">
+        <div class="menu-item"><div class="price-row"><span class="name">White Fish</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Cake</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Yellowtail (Hamachi)</span><span class="leader"></span><span class="price">$3.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Shrimp (Ebi)</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Squid (Ika)</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Scallop (Hotate)</span><span class="leader"></span><span class="price">$4.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Salmon Roe (Ikura)</span><span class="leader"></span><span class="price">$4.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Smelt Roe (Masago)</span><span class="leader"></span><span class="price">$3.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Custard (Tamago)</span><span class="leader"></span><span class="price">$2.00</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Tuna (Maguro)</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">White Tuna</span><span class="leader"></span><span class="price">$3.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Smoked Salmon</span><span class="leader"></span><span class="price">$3.50</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Mackerel (Saba)</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Eel (Unagi)</span><span class="leader"></span><span class="price">$3.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Octopus (Tako)</span><span class="leader"></span><span class="price">$2.95</span></div></div>
+        <div class="menu-item"><div class="price-row"><span class="name">Flying Fish Roe (Tobiko)</span><span class="leader"></span><span class="price">$3.95</span></div></div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="menu-cta reveal">
+      <span class="eyebrow">Ready when you are</span>
+      <h2 class="serif" style="margin-top:.5rem;">Dine in, or take Magoya home.</h2>
+      <div class="menu-cta__actions">
+        <!-- TODO: swap for OpenTable/Resy embed -->
+        <a class="btn btn-solid" href="tel:+18454697874">Reserve a Table</a>
+        <a class="btn btn-glass liquid-glass" href="https://www.grubhub.com/restaurant/magoya-japanese-restaurant-41-brookside-ave-chester/1307865" target="_blank" rel="noopener">Order Online <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <p class="menu-legal">Prices and availability subject to change.</p>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h2 class="serif">MAGOYA</h2>
+        <p class="muted">Sushi, sashimi and Japanese kitchen — where East meets West, in the Hudson Valley.</p>
+        <div class="footer__social">
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Facebook" title="Facebook"><i data-lucide="facebook"></i></a>
+          <!-- TODO: real profile URL -->
+          <a class="icon-btn liquid-glass" href="#" aria-label="Instagram" title="Instagram"><i data-lucide="instagram"></i></a>
+          <a class="icon-btn liquid-glass" href="https://www.yelp.com/biz/magoya-japanese-restaurant-chester" target="_blank" rel="noopener" aria-label="Yelp" title="Yelp"><i data-lucide="star"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="todays-special.html">Today's Special</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <ul>
+          <li><span>41 Brookside Ave</span></li>
+          <li><span>Chester, NY 10918</span></li>
+          <li><a href="tel:+18454697874">Tel (845) 469-7874</a></li>
+          <li><span>Fax (845) 469-7743</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <ul>
+          <li><span>Mon–Thu · 12:00–21:30</span></li>
+          <li><span>Fri–Sat · 12:00–22:00</span></li>
+          <li><span>Sun · 12:00–21:00</span></li>
+          <li><span class="amber">Tue · Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2025 Magoya. All rights reserved.</span>
+      <span>Chester, NY · Hudson Valley</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script defer src="assets/js/lib/gsap.min.js"></script>
+  <script defer src="assets/js/lib/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/lib/lenis.min.js"></script>
+  <script defer src="assets/js/lib/lucide.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/menu.js"></script>
+</body>
+</html>
